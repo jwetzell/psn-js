@@ -38,7 +38,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.8",
 		"@types/node": "26.6.6",
-		"globals": "17.14.0",
+		"globals": "17.15.0",
 		"rimraf": "6.1.4",
 		"tsdown": "0.23.8",
 		"typescript": "6.0.3"
